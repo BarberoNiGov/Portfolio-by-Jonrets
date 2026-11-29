@@ -340,8 +340,8 @@
     {
       id: 'reverse-bingo',
       skipGrid: true,
-      name: 'Reverse Bingo — Live Event Platform',
-      shortDesc: 'Laravel + Vue live-event platform that ran at a 600-person corporate event — cards settle before the event, so game night never depends on the venue network',
+      name: 'Reverse Bingo',
+      shortDesc: 'Live bingo module that locks its player pool from the events platform\'s check-in data',
       longDesc: 'Built at CDO Foodsphere and ran live at a 600-person corporate event. Cards are claimed and locked before the event, so game night needs only two or three browser clients. Online phones mark hits automatically; offline players use a PNG or installable PWA card and tap their own tally. The server stays authoritative: every draw is validated, eliminations are written in a transaction, and clients receive a revision-stamped broadcast, resyncing from a snapshot if they detect a gap. At registration close, attendance and raffle eligibility are frozen into a snapshot; the pot and the cut follow that set. The run of show spans six stages — prepare, distribute, close, play, crown, archive — with a desk playbook for re-issue and late entry. Host controls include draw, eliminate/restore, revert, and end, with a stage reveal for the champion. Screenshots are from test events; participant data is redacted.',
       techStack: ['Laravel', 'PHP', 'Vue 3', 'Inertia.js', 'Reverb (WebSockets)', 'SQL Server', 'Queue Worker', 'k6'],
       features: [
@@ -959,11 +959,13 @@
   });
 
   var RESUME_VARIANTS = {
-    ai: {
-      pdf: 'assets/resume/Jonrich_Bascug_AI_Engineer.pdf',
-      file: 'Jonrich_Bascug_AI_Engineer.pdf',
-      label: 'AI Application Engineer'
-    },
+    // AI variant hidden. The PDF, DOCX, and HTML remain in assets/resume/.
+    // Uncomment to re-link it in the hero and the modal tabs.
+    // ai: {
+    //   pdf: 'assets/resume/Jonrich_Bascug_AI_Engineer.pdf',
+    //   file: 'Jonrich_Bascug_AI_Engineer.pdf',
+    //   label: 'AI Application Engineer'
+    // },
     fullstack: {
       pdf: 'assets/resume/Jonrich_Bascug_Fullstack.pdf',
       file: 'Jonrich_Bascug_Fullstack.pdf',
@@ -983,8 +985,8 @@
 
   if (resumeOverlay && resumeModal && resumeClose && resumeIframe && resumeDownload && resumeOpen) {
     var setResumeVariant = function (variant) {
-      var data = RESUME_VARIANTS[variant] || RESUME_VARIANTS.ai;
-      var key = RESUME_VARIANTS[variant] ? variant : 'ai';
+      var data = RESUME_VARIANTS[variant] || RESUME_VARIANTS.fullstack;
+      var key = RESUME_VARIANTS[variant] ? variant : 'fullstack';
 
       resumeTabs.forEach(function (tab) {
         var active = tab.getAttribute('data-resume-variant') === key;

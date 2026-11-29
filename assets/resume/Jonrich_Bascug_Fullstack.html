@@ -46,34 +46,37 @@
 <p class="title">Full-Stack Web Application Developer</p>
 <p class="contact">Valenzuela City, Philippines | jbbascug20@gmail.com | 0908 668 3254 | linkedin.com/in/jonrich-bascug | portfolio-by-jonrets.netlify.app</p>
 <h2>Summary</h2>
-<p>Full-stack web application developer who builds and maintains internal business systems end to end — workflow, database, UI, security, and deployment. Shipped systems across complaint tracking, company events, clinic operations, and operational workflows, hardened five legacy systems, and moved them onto supported Laravel/PHP releases. Product and UX mindset; I use AI agents to accelerate implementation while keeping specification, code review, and verification in human hands.</p>
+<p>Full-stack web application developer building internal business systems in Laravel, PHP, MySQL, and Vue. Complaint tracking, clinic records, and event systems, plus five legacy codebases upgraded to supported releases. Writes the spec, the code, and the tests.</p>
 <h2>Core Skills</h2>
-<p class="skill"><b>Application Development:</b> Laravel, PHP, MySQL, SQL Server, Vue 3, Inertia.js, Blade, Tailwind, jQuery, AJAX, REST APIs, Python, FastAPI</p><p class="skill"><b>Systems &amp; Product:</b> System design, workflow analysis, information architecture, requirements discovery, failure-state design, RBAC</p><p class="skill"><b>Security &amp; Reliability:</b> MFA (TOTP + email OTP), audit logging, password policy and expiry, brute-force protection, OWASP, dependency/CVE remediation</p><p class="skill"><b>UI/UX:</b> UI design, user flows, forms, tables, data-entry UX, dashboards, admin interfaces, Figma</p><p class="skill"><b>AI-Assisted Delivery:</b> Spec-driven development, context handoff, verification gates, MCP-based tooling, LLM integration (OpenAI, Gemini, OpenRouter)</p><p class="skill"><b>Tools:</b> Git, GitHub, GitLab, Bitbucket, Docker, pytest, k6</p>
+<p class="skill"><b>Application Development:</b> Laravel, PHP, MySQL, SQL Server, Vue 3, Inertia.js, Blade, Tailwind, jQuery, AJAX, REST APIs, Python, FastAPI</p><p class="skill"><b>Systems &amp; Product:</b> System design, workflow analysis, information architecture, requirements discovery, failure-state design, RBAC</p><p class="skill"><b>Security &amp; Reliability:</b> MFA (TOTP + email OTP), audit logging, password policy and expiry, brute-force protection, OWASP, dependency/CVE remediation</p><p class="skill"><b>UI/UX:</b> UI design, user flows, forms, tables, data-entry UX, dashboards, admin interfaces, Figma</p><p class="skill"><b>AI-Assisted Delivery:</b> Spec-driven development, context handoff, verification gates, MCP-based tooling, LLM integration (OpenAI, Gemini, OpenRouter)</p><p class="skill"><b>Tools:</b> Git, GitHub, GitLab, Bitbucket, Docker, pytest</p>
 <h2>Experience</h2>
 <div class="job"><div class="line"><b>CDO Foodsphere, Inc.</b><span>Dec 2024 - Present</span></div><p class="role">Application Support Specialist &mdash; <span class="muted">Valenzuela City, Philippines | Remote-first</span></p>
 <p class="scope">Builds and maintains internal business applications in Laravel/PHP/MySQL/Vue.</p>
 <p class="group">Enterprise Systems</p><ul>
-<li>Shipped an event check-in system across two plant sites for four events a year (700–5,000+ attendees), cutting check-in from 1–2 minutes to a 2–3 second scan and replacing manual name-and-detail writing.</li>
-<li>Built a clinic system used by 15+ nurses and doctors across P2 and P3 on both shifts, managing 2,000–5,000 records a quarter; replaced paper intake and cut lookup from ~10s to ~2s.</li>
-<li>Built an event platform that has run 15+ company events — CMS-style registration/raffle pages, kiosks, participant management, and Deal or No Deal — removing the recurring developer ticket for every template change.</li>
-<li>Led development of three interactive systems for IT Week in one month for 500+ attendees, including a 200+ photo AI pipeline and a 6x6 game ranked #1 for engagement with 500+ players and 1,000+ sessions; coordinated a 30+ person IT department, and the IT Head endorsed an annual repeat.</li>
+<li>Shipped an event check-in system across two plant sites. A three-second scan replaced a one-to-two-minute manual form.</li>
+<li>Built a clinic records system used by 15 nurses and doctors across two sites on both shifts. Replaced paper intake and cut patient lookup from 10 seconds to 2.</li>
+<li>Built the events platform behind company events, with self-service registration and raffle pages that removed the recurring developer ticket for every template change. It handles kiosks, participant scenarios, editable prize sets that run minor, major, then grand raffles, and Reverse Bingo, which locks its live player pool from the same check-in data.</li>
+<li>Led three interactive systems for IT Week in one month, including a photo pipeline and a 6x6 game ranked first for engagement. Coordinated a 30-person IT department, and the IT head endorsed an annual repeat.</li>
 </ul>
 <p class="group">Security &amp; Reliability</p><ul>
-<li>Owned a five-system hardening program end to end: remediated 100+ vulnerable dependencies in legacy Laravel 6/7 and PHP systems, upgraded them to supported releases, and shipped MFA, audit logging, password expiry, and 3-attempt auto-lock; the follow-up scan showed fewer findings.</li>
-<li>Designed MFA for a mixed workforce — TOTP and email OTP, bcrypt recovery codes, and a deskless/shared-terminal mode; lockout and reset tickets rose for three weeks, then returned to normal.</li>
-<li>Designed three-tier audit logging — global observer, trait-based per-model, and manual for non-CRUD events — with device/location enrichment and the admin screens that expose it.</li>
+<li>Hardened five legacy Laravel 6/7 systems after a security incident. Cleared 100+ vulnerable dependencies, upgraded PHP to supported releases, and shipped MFA, audit logging, password expiry, and account lockout.</li>
+<li>Designed MFA for a mixed workforce: TOTP and email OTP, hashed recovery codes, and a shared-terminal mode for staff without a desk. Lockout tickets rose for three weeks, then returned to normal.</li>
+<li>Designed audit logging at three levels: global, per model, and manual for events that are not record changes. Added device and location context and the admin screens that expose it.</li>
 </ul>
 <p class="group">Product &amp; Modernization</p><ul>
-<li>Built an AI-assisted analysis view for the Customer Complaint Tracking System (CCTR), used by the Customer Operations Manager, QA, and executives; answers questions in 3–7 seconds across a system serving 20+ departments, with a fallback LLM provider.</li>
-<li>Completed a phased major-version migration of 60–100+ Blade files across the five hardening systems (Bootstrap 4 to 5.3, AdminLTE 3 to 4, DataTables 1.10 to 2.3), with faster page load and build time, no regressions, and an unused rollback plan; also redesigned and shipped three internal security/admin screens.</li>
+<li>Built an AI-assisted analysis view for the complaint tracking system, used by the Customer Operations Manager, QA, and executives. It answers plain-language questions in three to seven seconds across 20+ departments.</li>
+<li>Migrated 60 to 100+ Blade templates to Bootstrap 5.3, AdminLTE 4, and DataTables 2.3 across five systems, with no regressions. Also redesigned and shipped three internal security and admin screens.</li>
 </ul>
 </div>
 <h2>Selected Projects</h2>
-<div class="project"><div class="line"><span><b>Reverse Bingo — Live Event Platform</b> <span class="muted">&mdash; Laravel + Vue | 600-person live event</span></span><span>2026</span></div><ul>
-<li>Built a live-event platform that ran at a 600-person event on 2–3 browser clients: cards lock before the event, offline players use a PNG/PWA card, and revision-stamped WebSocket draws resync on a gap; 287 tests / 1,668 assertions.</li>
+<div class="project"><div class="line"><span><b>AI Security Agent</b> <span class="muted">&mdash; Paid engagement | Laravel, PHP, Python</span></span><span>2026</span></div><ul>
+<li>Built a static-analysis agent for legacy Laravel and PHP systems: schema-validated JSON output, a deterministic detection core, LLM triage, and 190+ tests across a CLI and REST interface.</li>
 </ul></div>
-<div class="project"><div class="line"><span><b>NotiLog — Private Notification History</b> <span class="muted">&mdash; Kotlin | Android | Google Play | 70+ installs</span></span><span>2026</span></div><ul>
-<li>Shipped a Kotlin Android app, live on Google Play: encrypted on-device notification history with no account, ads, or analytics, plus optional end-to-end encrypted partner sharing.</li>
+<div class="project"><div class="line"><span><b>Troupe: Persona-Conditioned Coding Agents</b> <span class="muted">&mdash; Meta Global AI Developer Hackathon | Public repo</span></span><span>2026</span></div><ul>
+<li>Selected as one of 20,000 participants from 34,000+ applicants. Built a studio where eleven persona agents generate motion graphics from one brief, with 56 tests and a blind vote.</li>
+</ul></div>
+<div class="project"><div class="line"><span><b>NotiLog: Private Notification History</b> <span class="muted">&mdash; Kotlin | Android | Google Play</span></span><span>2026</span></div><ul>
+<li>Shipped a Kotlin app that keeps an encrypted notification history on the device, with no account and no analytics.</li>
 </ul></div>
 <h2>Education &amp; Certifications</h2>
 <div class="line"><b>B.S. Computer Science &mdash; Our Lady of Fatima University</b><span>Jan 2020 - Aug 2024</span></div>
