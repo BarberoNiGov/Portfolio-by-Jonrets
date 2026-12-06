@@ -40,6 +40,28 @@ EXPERIENCE = {
     "dates": "Dec 2024 - Present",
 }
 
+OTHER_EXPERIENCE = [
+    {
+        "company": "Fastel Services Inc.",
+        "location": "Tondo, Manila, Philippines",
+        "role": "IT Support Intern",
+        "dates": "Feb 2024 - May 2024",
+        "bullets": [
+            "Built a full-stack job exam application in C#, WinForms, and MySQL with SMTP delivery, used for hiring across multiple Fastel branches.",
+            "Automated document-change email alerts and daily backups for Google Sheets with Google Apps Script, and consolidated WFM and Sheets data into one Excel dataset with Power Query.",
+        ],
+    },
+    {
+        "company": "Freelance Web & Graphic Designer",
+        "location": "Self-employed",
+        "role": "",
+        "dates": "Jan 2022 - Aug 2024",
+        "bullets": [
+            "Designed web and graphic assets in Figma and Canva for client projects.",
+        ],
+    },
+]
+
 AI = {
     "title": "AI Application Engineer \u2014 Agentic Systems & Enterprise Software",
     "summary": (
@@ -59,7 +81,7 @@ AI = {
     "groups": [
         ("AI & Agentic Delivery", [
             "Owned a five-system hardening program end to end: one implementation spec, adapted per system, executed through a phased agent loop with a verification gate; remediated 100+ vulnerable dependencies and upgraded legacy Laravel/PHP systems to supported releases.",
-            "Built an AI-assisted analysis view for the complaint tracking system, used by the Customer Operations Manager, QA, and executives, answering questions in 3\u20137 seconds across a system serving 20+ departments, with a fallback LLM provider.",
+            "Built an AI-assisted analysis view for the complaint tracking system, used by the Customer Operations Manager, QA, and executives, answering plain-language questions across a system serving 20+ departments, with a fallback LLM provider.",
             "Introduced agentic AI workflows to a small team and shared informal guidance on MCP-based tooling (Chrome DevTools MCP) for QA, testing, debugging, and code generation.",
         ]),
         ("Security & Reliability", [
@@ -69,7 +91,7 @@ AI = {
         ("Enterprise Systems", [
             "Shipped an event check-in system across two plant sites for four events a year (700\u20135,000+ attendees), cutting check-in from 1\u20132 minutes to a 2\u20133 second scan.",
             "Built a clinic system used by 15+ nurses and doctors across two sites and both shifts, managing 2,000\u20135,000 records a quarter; replaced paper intake and cut lookup from ~10s to ~2s.",
-            "Built an event platform that has run 15+ company events, plus Reverse Bingo, a 600-person live-event system with pre-event card lock, offline PNG/PWA fallback, and revision-stamped WebSocket draws.",
+            "Built an event platform that has run 4+ company events, plus Reverse Bingo, a 600-person live-event system with pre-event card lock, offline PNG/PWA fallback, and revision-stamped WebSocket draws.",
         ]),
     ],
     "projects": [
@@ -79,7 +101,7 @@ AI = {
         ("Troupe \u2014 Persona-Conditioned Coding Agents", "Meta Global AI Developer Hackathon | Public MIT repo", "2026", [
             "Selected as one of 20,000 participants from 34,000+ applicants. Built a studio where 11 persona-conditioned agents generated 8/8 valid outputs in 2D, 3D, and Hybrid with zero render errors; 56 tests; blind-voted for visual and palette diversity.",
         ]),
-        ("NotiLog \u2014 Private Notification History", "Live on Google Play | 70+ installs", "2026", [
+        ("NotiLog \u2014 Private Notification History", "Live on Google Play | 80+ installs", "2026", [
             "Shipped a Kotlin Android app: encrypted on-device notification history, no account/ads/analytics, plus optional end-to-end encrypted partner sharing.",
         ]),
     ],
@@ -87,47 +109,42 @@ AI = {
 }
 
 FULLSTACK = {
-    "title": "Full-Stack Web Application Developer",
-    "scope": "Builds and maintains internal business applications in Laravel/PHP/MySQL/Vue.",
+    "title": "Full-Stack Web Developer \u2014 Enterprise Systems & UI",
+    "scope": None,
     "summary": (
-        "Full-stack web application developer building internal business systems in Laravel, PHP, "
-        "MySQL, and Vue. Complaint tracking, clinic records, and event systems, plus five legacy "
-        "codebases upgraded to supported releases. Writes the spec, the code, and the tests."
+        "Full-stack web developer with 2 years building internal business systems in Laravel, PHP, "
+        "MySQL, and Vue \u2014 complaint tracking, clinic records, and event platforms used across multiple "
+        "sites. Writes the spec, the code, and the tests; uses AI agents for implementation while keeping "
+        "review and verification in human hands."
     ),
     "skills": [
-        ("Application Development", "Laravel, PHP, MySQL, SQL Server, Vue 3, Inertia.js, Blade, Tailwind, jQuery, AJAX, REST APIs, Python, FastAPI"),
-        ("Systems & Product", "System design, workflow analysis, information architecture, requirements discovery, failure-state design, RBAC"),
-        ("Security & Reliability", "MFA (TOTP + email OTP), audit logging, password policy and expiry, brute-force protection, OWASP, dependency/CVE remediation"),
-        ("UI/UX", "UI design, user flows, forms, tables, data-entry UX, dashboards, admin interfaces, Figma"),
-        ("AI-Assisted Delivery", "Spec-driven development, context handoff, verification gates, MCP-based tooling, LLM integration (OpenAI, Gemini, OpenRouter)"),
-        ("Tools", "Git, GitHub, GitLab, Bitbucket, Docker, pytest"),
+        ("Frontend", "Vue 3, Inertia.js, Blade, Tailwind, Bootstrap 5, jQuery, JavaScript, HTML/CSS"),
+        ("Backend", "Laravel, PHP, Python, FastAPI, REST APIs, queue workers"),
+        ("Database", "MySQL, SQL Server, schema design, migrations"),
+        ("UI & Design", "Figma, design systems, admin and dashboard UI, forms and data-entry UX"),
+        ("Security", "MFA (TOTP + email OTP), audit logging, RBAC, OWASP, CVE remediation"),
+        ("AI & Tools", "LLM integration (OpenAI, Gemini, OpenRouter), spec-driven development, verification gates, Git, GitHub/GitLab/Bitbucket, Docker, pytest"),
     ],
     "groups": [
-        ("Enterprise Systems", [
-            "Shipped an event check-in system across two plant sites. A three-second scan replaced a one-to-two-minute manual form.",
-            "Built a clinic records system used by 15 nurses and doctors across two sites on both shifts. Replaced paper intake and cut patient lookup from 10 seconds to 2.",
-            "Built the events platform behind company events, with self-service registration and raffle pages that removed the recurring developer ticket for every template change. It handles kiosks, participant scenarios, editable prize sets that run minor, major, then grand raffles, and Reverse Bingo, which locks its live player pool from the same check-in data.",
-            "Led three interactive systems for IT Week in one month, including a photo pipeline and a 6x6 game ranked first for engagement. Coordinated a 30-person IT department, and the IT head endorsed an annual repeat.",
-        ]),
-        ("Security & Reliability", [
-            "Hardened five legacy Laravel 6/7 systems after a security incident. Cleared 100+ vulnerable dependencies, upgraded PHP to supported releases, and shipped MFA, audit logging, password expiry, and account lockout.",
-            "Designed MFA for a mixed workforce: TOTP and email OTP, hashed recovery codes, and a shared-terminal mode for staff without a desk. Lockout tickets rose for three weeks, then returned to normal.",
-            "Designed audit logging at three levels: global, per model, and manual for events that are not record changes. Added device and location context and the admin screens that expose it.",
-        ]),
-        ("Product & Modernization", [
-            "Built an AI-assisted analysis view for the complaint tracking system, used by the Customer Operations Manager, QA, and executives. It answers plain-language questions in three to seven seconds across 20+ departments.",
-            "Migrated 60 to 100+ Blade templates to Bootstrap 5.3, AdminLTE 4, and DataTables 2.3 across five systems, with no regressions. Also redesigned and shipped three internal security and admin screens.",
+        ("", [
+            "Hardened five legacy Laravel 6/7 systems after a security incident: remediated 100+ vulnerable dependencies, upgraded PHP to supported releases, and shipped MFA (TOTP + email OTP, shared-terminal mode for deskless staff) and three-tier audit logging with device and location context.",
+            "Built the clinic records system in Laravel/PHP/MySQL used by 15+ nurses and doctors across two sites and both shifts, handling 2,000\u20135,000 records a quarter; replaced paper intake and cut patient lookup from ~10s to ~2s.",
+            "Built the events platform in Laravel/Vue/SQL Server \u2014 self-service registration, kiosks, e-Raffle, Deal or No Deal, and Reverse Bingo; removed the recurring developer ticket for every template change and has run 4+ company events, including a live 600-person game night.",
+            "Built an AI-assisted analysis view for the complaint tracking system, used by the Customer Operations Manager, QA, and executives across 20+ departments, with a fallback LLM provider.",
+            "Built three interactive systems in one month for a 500+ attendee IT Week \u2014 a Smart TV photo pipeline and a 6\u00d76 game with the highest play count of the three; coordinated 30+ people across IT, and the IT head endorsed an annual repeat.",
+            "Migrated 60\u2013100+ Blade views per system across five systems to Bootstrap 5.3, AdminLTE 4, and DataTables 2.3, with no reported regressions.",
+            "Set up the team's agentic delivery workflow \u2014 written spec, context handoff, and a verification gate \u2014 and shared MCP-based tooling for QA, testing, and debugging.",
         ]),
     ],
     "projects": [
-        ("AI Security Agent", "Paid engagement | Laravel, PHP, Python", "2026", [
-            "Built a static-analysis agent for legacy Laravel and PHP systems: schema-validated JSON output, a deterministic detection core, LLM triage, and 190+ tests across a CLI and REST interface.",
+        ("AI Security Agent", "Paid trial, client accepted | Laravel, PHP, Python", "2026", [
+            "Built a static-analysis agent for legacy Laravel and PHP codebases under a locked output contract: schema-validated JSON, a deterministic detection core, LLM triage, 190+ tests, and CLI/REST parity.",
         ]),
-        ("Troupe: Persona-Conditioned Coding Agents", "Meta Global AI Developer Hackathon | Public repo", "2026", [
-            "Selected as one of 20,000 participants from 34,000+ applicants. Built a studio where eleven persona agents generate motion graphics from one brief, with 56 tests and a blind vote.",
+        ("Troupe \u2014 Persona-Conditioned Coding Agents", "Meta Global AI Developer Hackathon | MIT repo: github.com/BarberoNiGov/Troupe-Meta", "2026", [
+            "Built a studio where 11 persona-conditioned agents generate motion graphics from one brief: 8/8 valid outputs across 2D, 3D, and Hybrid with zero render errors, 56 tests, and a blind vote.",
         ]),
-        ("NotiLog: Private Notification History", "Kotlin | Android | Google Play", "2026", [
-            "Shipped a Kotlin app that keeps an encrypted notification history on the device, with no account and no analytics.",
+        ("NotiLog \u2014 Private Notification History", "Live on Google Play | 80+ installs", "2026", [
+            "Shipped a Kotlin Android app that keeps an encrypted on-device notification history, with no account, ads, or analytics, plus optional QR-paired end-to-end encrypted sharing.",
         ]),
     ],
     "also": None,
@@ -228,7 +245,7 @@ def build_docx(variant, out_path: Path):
     _run(p, variant["summary"])
     _spacing(p, after=1)
 
-    _heading(doc, "Core Skills")
+    _heading(doc, "Skills")
     for label, values in variant["skills"]:
         p = doc.add_paragraph()
         _run(p, label + ": ", bold=True)
@@ -258,11 +275,27 @@ def build_docx(variant, out_path: Path):
         p.paragraph_format.keep_with_next = True
 
     for heading, bullets in variant["groups"]:
-        p = doc.add_paragraph()
-        _run(p, heading, bold=True, size=9.5, color=(0x03, 0x66, 0xD6))
-        _spacing(p, before=4, after=1, line=1.0)
-        p.paragraph_format.keep_with_next = True
+        if heading:
+            p = doc.add_paragraph()
+            _run(p, heading, bold=True, size=9.5, color=(0x03, 0x66, 0xD6))
+            _spacing(p, before=4, after=1, line=1.0)
+            p.paragraph_format.keep_with_next = True
         for b in bullets:
+            _bullet(doc, b)
+
+    for job in OTHER_EXPERIENCE:
+        p = doc.add_paragraph()
+        p.paragraph_format.tab_stops.add_tab_stop(width, WD_TAB_ALIGNMENT.RIGHT)
+        _run(p, job["company"], bold=True, size=9.5)
+        _run(p, "\t" + job["dates"], size=9, color=(0x44, 0x44, 0x44))
+        _spacing(p, before=4, after=0, line=1.0)
+        if job.get("role"):
+            p = doc.add_paragraph()
+            _run(p, job["role"], italic=True, size=9.5)
+            _run(p, " \u2014 " + job["location"], size=9.5, color=(0x55, 0x55, 0x55))
+            _spacing(p, after=1, line=1.0)
+            p.paragraph_format.keep_with_next = True
+        for b in job.get("bullets", []):
             _bullet(doc, b)
 
     _heading(doc, "Selected Projects")
@@ -312,7 +345,7 @@ def build_html(variant, out_path: Path):
     b.append("<h2>Summary</h2>")
     b.append(f"<p>{esc(variant['summary'])}</p>")
 
-    b.append("<h2>Core Skills</h2>")
+    b.append("<h2>Skills</h2>")
     b.append("".join(
         f'<p class="skill"><b>{esc(label)}:</b> {esc(values)}</p>'
         for label, values in variant["skills"]
@@ -327,10 +360,27 @@ def build_html(variant, out_path: Path):
     if variant.get("scope"):
         b.append(f'<p class="scope">{esc(variant["scope"])}</p>')
     for heading, bullets in variant["groups"]:
-        b.append(f'<p class="group">{esc(heading)}</p><ul>')
+        if heading:
+            b.append(f'<p class="group">{esc(heading)}</p>')
+        b.append("<ul>")
         b.extend(f"<li>{esc(x)}</li>" for x in bullets)
         b.append("</ul>")
     b.append("</div>")
+
+    for job in OTHER_EXPERIENCE:
+        b.append(
+            '<div class="line subjob">'
+            f'<b>{esc(job["company"])}</b><span>{esc(job["dates"])}</span></div>'
+        )
+        if job.get("role"):
+            b.append(
+                f'<p class="role">{esc(job["role"])} &mdash; '
+                f'<span class="muted">{esc(job["location"])}</span></p>'
+            )
+        if job.get("bullets"):
+            b.append("<ul>")
+            b.extend(f"<li>{esc(x)}</li>" for x in job["bullets"])
+            b.append("</ul>")
 
     b.append("<h2>Selected Projects</h2>")
     for name, meta, year, bullets in variant["projects"]:
@@ -393,6 +443,7 @@ def build_html(variant, out_path: Path):
   li {{ margin: 0 0 1.2pt; }}
   .also {{ font-size: 9pt; color: #555; margin-top: 2pt; }}
   .job, .project {{ page-break-inside: avoid; }}
+  .subjob {{ margin-top: 3pt; }}
   .project {{ margin-bottom: 2.5pt; }}
 </style>
 </head>
