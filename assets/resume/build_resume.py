@@ -35,7 +35,7 @@ CONTACT = [
 
 EXPERIENCE = {
     "company": "CDO Foodsphere, Inc.",
-    "location": "Valenzuela City, Philippines | Remote-first",
+    "location": "Valenzuela City, Philippines | Hybrid",
     "role": "Application Support Specialist",
     "dates": "Dec 2024 - Present",
 }
