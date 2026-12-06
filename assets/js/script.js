@@ -185,6 +185,27 @@
       ]
     },
     {
+      id: 'kia-bot',
+      name: 'Kia-BOT — Kiosk Chatbot for Student Inquiries',
+      section: 'exploration',
+      badge: 'Thesis',
+      shortDesc: 'Thesis project: an NLP kiosk chatbot that answers student inquiries instead of keyword-matching them',
+      longDesc: 'My undergraduate thesis. Kia-BOT answers student inquiries from a kiosk using NLP rather than keyword matching. I led technical planning and owned the dataset: built and managed it in JSON, processed it in Python, and expanded the training data by rephrasing entries. I researched the NLP approach, then debugged and tested the bot until the answers held up. Academic project — not deployed in production.',
+      techStack: ['Python', 'NLP', 'JSON', 'Dataset Engineering', 'Testing'],
+      features: [
+        'Undergraduate thesis — led technical planning for the kiosk chatbot',
+        'Built and managed the inquiry dataset in JSON; processed it in Python',
+        'Expanded training data by rephrasing dataset entries',
+        'Applied NLP research to the inquiry-matching approach',
+        'Debugged and tested answer accuracy',
+        'Demo runs on a physical kiosk (2:55 video)',
+        'Academic project, not deployed in production'
+      ],
+      link: { href: 'https://www.youtube.com/watch?v=V0i2QuFyhI4', label: 'Watch the demo on YouTube' },
+      mediaFit: 'cover',
+      images: ['assets/img/Portfolio Images/Kia-BOT/1.jpg']
+    },
+    {
       id: 'recipe-corpus',
       name: 'Recipe Corpus Ingestion',
       section: 'exploration',
@@ -207,8 +228,8 @@
       id: 'notilog',
       name: 'NotiLog — Notification Log',
       section: 'exploration',
-      shortDesc: 'Free, private, encrypted on-device notification history — live on Google Play with 70+ installs',
-      longDesc: 'Personal project, free and live on Google Play with 70+ installs (Productivity, updated Oct 19, 2026). NotiLog keeps a private history of notifications even after they are dismissed, cleared, or missed — including messages a sender unsends. Privacy-first: no account, no ads, no analytics, and no backend that stores notifications; history is encrypted at rest with SQLCipher (AES-256) and the Android Keystore. Optional partner sharing pairs two phones by QR and sends content only to that paired device, end-to-end encrypted and off by default; the ciphertext is relayed through the public ntfy.sh service, which cannot read it but can observe metadata such as timing and IP address. Uninstalling erases everything.',
+      shortDesc: 'Free, private, encrypted on-device notification history — live on Google Play with 80+ installs',
+      longDesc: 'Personal project, free and live on Google Play with 80+ installs (Productivity, updated Oct 19, 2026). NotiLog keeps a private history of notifications even after they are dismissed, cleared, or missed — including messages a sender unsends. Privacy-first: no account, no ads, no analytics, and no backend that stores notifications; history is encrypted at rest with SQLCipher (AES-256) and the Android Keystore. Optional partner sharing pairs two phones by QR and sends content only to that paired device, end-to-end encrypted and off by default; the ciphertext is relayed through the public ntfy.sh service, which cannot read it but can observe metadata such as timing and IP address. Uninstalling erases everything.',
       techStack: ['Kotlin', 'Android', 'Notification Access', 'SQLCipher', 'Android Keystore', 'End-to-end Encryption', 'QR Pairing'],
       features: [
         'Background capture once Notification Access is granted, with auto-reconnect after reboot',
@@ -218,7 +239,7 @@
         'Banking, 2FA, password manager, and OTP notifications excluded by default; custom app and keyword exclusions',
         'Optional PIN, plus encrypted backup and restore with a user-controlled passphrase',
         'Optional partner sharing: QR pairing, end-to-end encrypted, off by default, unpair anytime',
-        'Free, with 70+ installs on Google Play',
+        'Free, with 80+ installs on Google Play',
         'No account, no ads, no analytics; notification history stays encrypted on-device'
       ],
       link: { href: 'https://play.google.com/store/apps/details?id=com.notilog.app&hl=en', label: 'View on Google Play' },
@@ -263,13 +284,13 @@
       id: 'cctr',
       name: 'Customer Complaint Tracking System (CCTR)',
       shortDesc: 'Complaint tracking for 20+ departments, with an AI analysis view used by operations, QA, and executives',
-      longDesc: 'CCTR records and tracks customer complaints end to end. I maintain and support the system and added dashboard and analysis features: multi-dimensional complaint filters, KPI summaries, and analysis charts. Its AI-assisted analysis view summarizes complaint records, surfaces trends, suggests likely root causes, and answers natural-language questions in 3–7 seconds. It is used by the Customer Operations Manager, QA, and executives; the system serves 20+ departments, with a fallback LLM provider. The system also includes account security screens — MFA settings, login history, audit trail, and active users.',
+      longDesc: 'CCTR records and tracks customer complaints end to end. I maintain and support the system and added dashboard and analysis features: multi-dimensional complaint filters, KPI summaries, and analysis charts. Its AI-assisted analysis view summarizes complaint records, surfaces trends, suggests likely root causes, and answers natural-language questions. It is used by the Customer Operations Manager, QA, and executives; the system serves 20+ departments, with a fallback LLM provider. The system also includes account security screens — MFA settings, login history, audit trail, and active users.',
       techStack: ['Laravel', 'PHP', 'MySQL', 'JavaScript', 'AJAX', 'AI-assisted Data Analysis', 'LLM provider fallback'],
       features: [
         'Dashboard with multi-dimensional complaint filters',
         'KPI summaries — total complaints received and valid plant-related (VPR) share',
         'Analysis charts — monthly complaint trend and VPR vs. VNPR',
-        'AI-assisted analysis used by operations, QA, and executives; 3–7 second answers',
+        'AI-assisted analysis used by operations, QA, and executives',
         'System serves 20+ departments and 100+ complaints per month',
         'Fallback LLM provider for model availability',
         'Account security screens: MFA settings, login history, audit trail, and active users'
@@ -309,11 +330,11 @@
       id: 'e-raffle',
       name: 'Event Management & E-Raffle',
       badge: '3 systems',
-      shortDesc: 'Event platform that has run 15+ company events — registration kiosks, e-Raffle, Deal or No Deal, and Reverse Bingo',
-      longDesc: 'Company events required designing and physically cutting raffle and attendance tickets for the entire workforce, and check-in was manual and slow. I designed the in/out flow across two plant sites and shipped a session-based event platform used for 15+ company events: timestamped eligibility rules that block duplicate and late entries, a live participant dashboard for real-time turnout, prize sequencing with winner registration, and a CMS-style theme designer that lets non-technical staff customize registration and raffle pages themselves. The platform also includes registration and token kiosks, attendee details and statistics, e-Raffle prize and participant management, Deal or No Deal (20 briefcase holders, Player of the Night, Pick A Name side raffle, remote stage control), and Reverse Bingo. It removed the recurring developer ticket for every template change. Screenshots are from test/demo events; participant data is redacted.',
+      shortDesc: 'Event platform that has run 4+ company events — registration kiosks, e-Raffle, Deal or No Deal, and Reverse Bingo',
+      longDesc: 'Company events required designing and physically cutting raffle and attendance tickets for the entire workforce, and check-in was manual and slow. I designed the in/out flow across two plant sites and shipped a session-based event platform used for 4+ company events: timestamped eligibility rules that block duplicate and late entries, a live participant dashboard for real-time turnout, prize sequencing with winner registration, and a CMS-style theme designer that lets non-technical staff customize registration and raffle pages themselves. The platform also includes registration and token kiosks, attendee details and statistics, e-Raffle prize and participant management, Deal or No Deal (20 briefcase holders, Player of the Night, Pick A Name side raffle, remote stage control), and Reverse Bingo. It removed the recurring developer ticket for every template change. Screenshots are from test/demo events; participant data is redacted.',
       techStack: ['Laravel', 'PHP', 'MySQL', 'JavaScript', 'AJAX'],
       features: [
-        '15+ company events run on the platform',
+        '4+ company events run on the platform',
         'Automated event in/out + E-Raffle — removed manual ticket design and cutting',
         'Timestamped eligibility rules (blocks duplicate and late entries)',
         'Live participant dashboard — real-time turnout, no paper reconciliation',

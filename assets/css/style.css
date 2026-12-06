@@ -626,14 +626,6 @@ a:hover {
   color: var(--text-secondary);
 }
 
-.experience-subsection {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--text);
-  margin: 16px 0 6px;
-  padding-top: 4px;
-}
-
 .experience-details li {
   margin-bottom: 6px;
 }
