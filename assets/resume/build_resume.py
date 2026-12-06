@@ -112,10 +112,10 @@ FULLSTACK = {
     "title": "Full-Stack Web Developer \u2014 Enterprise Systems & UI",
     "scope": None,
     "summary": (
-        "Full-stack web developer with 2 years building internal business systems in Laravel, PHP, "
-        "MySQL, and Vue \u2014 complaint tracking, clinic records, and event platforms used across multiple "
-        "sites. Writes the spec, the code, and the tests; uses AI agents for implementation while keeping "
-        "review and verification in human hands."
+        "Full-stack developer with 2 years working end to end: data model, API, interface, and "
+        "production support. Laravel, PHP, Vue, and SQL on the application side; Figma, design systems, "
+        "and admin UI on the presentation side. Architecture decision first, AI-assisted implementation "
+        "second, human review before anything ships."
     ),
     "skills": [
         ("Frontend", "Vue 3, Inertia.js, Blade, Tailwind, Bootstrap 5, jQuery, JavaScript, HTML/CSS"),
